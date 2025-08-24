@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Scroll Motion Blur",
+    "description": "Spicetify extension that apply motion blur to everything scrollable",
+    "preview": "screenshot.png",
+    "main": "hidePodcasts.js",
+    "readme": "README.md",
+    "authors": [
+      { "name": "K_K Coder", "url": "https://github.com/k-k-coder-debug" }
+    ],
+    "tags": ["motion", "blur", "scroll"]
+  }
+]
